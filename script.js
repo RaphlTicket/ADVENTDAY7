@@ -50,7 +50,7 @@ function showLetter(decor) {
     snowman.appendChild(image);
  
     letterCount = letterCount + 1;
-    count.textContent = "Decoration:" + letterCount;
+    count.textContent = "Decoration: " + letterCount;
 }
 
 notebook.on("child_added", function (snapshot) {
