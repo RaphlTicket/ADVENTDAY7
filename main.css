@@ -1,4 +1,9 @@
 body {
+    background-image: url('advent7background.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
     color: red;
     text-align: center;
     font-family:  monospace;
@@ -11,13 +16,13 @@ body {
     box-sizing: border-box;
 }
 
-#door {
+#snowman {
     position: relative;
     width: fit-content;
     margin: 16px auto;
 }
 
-#doorImg {
+#snowmanImg {
     display: block;
     width: 300px;
     max-width: 80wv;
@@ -25,7 +30,7 @@ body {
     margin: 16px auto;
 }
 
-#door.placing {
+#snowman.placing {
     outline: 3px dashed gold;
 }
 
@@ -34,17 +39,17 @@ body {
     color: inherit;
 }
 
-.letter {
+.decor {
     position: absolute;
     width: 10%;
     transform: translate(-50%, -50%);
 } 
     
-.letter:hover {
+.decor:hover {
     transform: translate(-50%, -50%) scale(1.2);
 }
 
-#door.placing .letter {
+#door.placing .decor {
     pointer-events: none;
 }
 
