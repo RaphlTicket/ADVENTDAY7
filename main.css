@@ -1,7 +1,7 @@
 body {
     color: red;
     text-align: center;
-    font-family: : monospace;
+    font-family:  monospace;
     font-size: min(20px);
     padding: 20px;
     min-height: 100vh;
@@ -34,16 +34,42 @@ body {
     color: inherit;
 }
 
-.gift {
+.letter {
     position: absolute;
-    width: 10%
+    width: 10%;
     transform: translate(-50%, -50%);
 } 
     
-.gift:hover {
+.letter:hover {
     transform: translate(-50%, -50%) scale(1.2);
 }
 
-#door.placing .gift {
+#door.placing .letter {
     pointer-events: none;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: yellow;
+    background: #e5f3e9;
 }
