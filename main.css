@@ -4,12 +4,15 @@ body {
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
+
     color: red;
     text-align: center;
     font-family:  monospace;
     font-size: min(20px);
     padding: 20px;
     min-height: 100vh;
+    
+    overflow: hidden;
 }
 
 * {
