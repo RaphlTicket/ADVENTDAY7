@@ -1,0 +1,49 @@
+body {
+    color: red;
+    text-align: center;
+    font-family: : monospace;
+    font-size: min(20px);
+    padding: 20px;
+    min-height: 100vh;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+#door {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+
+#doorImg {
+    display: block;
+    width: 300px;
+    max-width: 80wv;
+    height: auto;
+    margin: 16px auto;
+}
+
+#door.placing {
+    outline: 3px dashed gold;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+.gift {
+    position: absolute;
+    width: 10%
+    transform: translate(-50%, -50%);
+} 
+    
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+#door.placing .gift {
+    pointer-events: none;
+}
