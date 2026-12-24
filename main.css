@@ -7,7 +7,7 @@ body {
 
     color: red;
     text-align: center;
-    font-family:  monospace;
+    font-family:  sans-serif;
     font-size: min(20px);
     padding: 20px;
     min-height: 100vh;
